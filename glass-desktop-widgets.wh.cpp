@@ -15,6 +15,8 @@
 /*
 # Glass Desktop Widgets
 
+![Glass Desktop Widgets](https://raw.githubusercontent.com/mercyblack011/glass-desktop-widgets/main/images/desktop.png)
+
 Premium, macOS-style frosted glass widgets that live on your desktop.
 
 The glass is rendered by the mod itself: your wallpaper is blurred, toned with
